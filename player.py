@@ -6,8 +6,8 @@ class Player:
     # False: player_start's y is the TOP of the bean (old behaviour).
     SPAWN_Y_IS_FEET = True
 
-    # draw the red collision box (handy when debugging collisions)
-    SHOW_HITBOX = True
+    # draw the red collision box around the bean
+    SHOW_HITBOX = False
 
     # Shrink the hitbox inside the visible bean, in pixels.
     # X is taken off BOTH the left and the right; TOP is taken off the head.
