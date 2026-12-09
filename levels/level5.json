@@ -1,0 +1,197 @@
+{
+  "name": "Level 5 - Mossy Hollow",
+  "theme": "forest",
+  "par_time": 150,
+  "checkpoints": [
+    [860, 500],
+    [1960, 500],
+    [2810, 500],
+    [4010, 500]
+  ],
+  "player_start": [150, 500],
+  "world_width": 5400,
+  "world_height": 650,
+  "exit": [5300, 380, 60, 120],
+  "objectives": [
+    {
+      "id": "defeat_six",
+      "type": "enemy_defeated",
+      "target": 6,
+      "text": "Defeat 6 enemies",
+      "required": true
+    },
+    {
+      "id": "defeat_all",
+      "type": "enemy_defeated",
+      "target": 8,
+      "text": "Defeat every enemy",
+      "required": false
+    },
+    {
+      "id": "coins",
+      "type": "coin_collected",
+      "target": 14,
+      "text": "Collect 14 coins",
+      "required": false
+    }
+  ],
+  "tiles": [
+    {
+      "rect": [0, 500, 700, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [850, 500, 500, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [1350, 620, 600, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1350, 500, 600, 120],
+      "type": "water"
+    },
+    {
+      "rect": [1430, 440, 120, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1620, 420, 120, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1810, 440, 120, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1950, 500, 700, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [2800, 500, 400, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [2900, 400, 150, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [3350, 500, 500, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [3500, 420, 100, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [4000, 500, 1400, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [4500, 480, 80, 20],
+      "type": "lava"
+    }
+  ],
+  "coins": [
+    {
+      "x": 200,
+      "y": 450,
+      "count": 3,
+      "dx": 50
+    },
+    [1490, 390],
+    [1680, 370],
+    [1870, 390],
+    {
+      "x": 1400,
+      "y": 565,
+      "count": 5,
+      "dx": 50
+    },
+    [2975, 350],
+    [3550, 370],
+    {
+      "x": 4200,
+      "y": 450,
+      "count": 4,
+      "dx": 50
+    }
+  ],
+  "pads": [
+    {
+      "type": "speed",
+      "x": 880,
+      "y": 500
+    },
+    {
+      "type": "spring",
+      "x": 1300,
+      "y": 500
+    },
+    {
+      "type": "jump",
+      "x": 2830,
+      "y": 500
+    },
+    {
+      "type": "speed",
+      "x": 4030,
+      "y": 500
+    }
+  ],
+  "lucky_blocks": [
+    [2250, 300],
+    [4700, 300]
+  ],
+  "enemies": [
+    {
+      "type": "walker",
+      "x": 400,
+      "y": 500,
+      "patrol": [350, 650]
+    },
+    {
+      "type": "walker",
+      "x": 950,
+      "y": 500,
+      "patrol": [880, 1300]
+    },
+    {
+      "type": "flyer",
+      "x": 1700,
+      "y": 350,
+      "patrol": [1450, 1900]
+    },
+    {
+      "type": "hopper",
+      "x": 2200,
+      "y": 500,
+      "patrol": [2000, 2600]
+    },
+    {
+      "type": "walker",
+      "x": 2900,
+      "y": 500,
+      "patrol": [2820, 3150]
+    },
+    {
+      "type": "hopper",
+      "x": 3600,
+      "y": 500,
+      "patrol": [3400, 3800]
+    },
+    {
+      "type": "walker",
+      "x": 4300,
+      "y": 500,
+      "patrol": [4100, 4450]
+    },
+    {
+      "type": "walker",
+      "x": 4900,
+      "y": 500,
+      "patrol": [4650, 5200]
+    }
+  ]
+}

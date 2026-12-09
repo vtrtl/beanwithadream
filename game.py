@@ -15,7 +15,7 @@ from themes import THEME_NAMES
 
 class Game:
     DEBUG = False
-    LEVELS = ["levels/level1.json", "levels/level2.json", "levels/level3.json"]  # in order of play
+    LEVELS = ["levels/level1.json", "levels/level2.json", "levels/level3.json", "levels/level4.json", "levels/level5.json", "levels/level6.json", "levels/level7.json", "levels/level8.json", "levels/level9.json"]  # in order of play
     THEME_PREVIEW = True  # press T while playing to cycle through the themes
 
     # gameplay numbers (the adaptive difficulty system will tune these later)

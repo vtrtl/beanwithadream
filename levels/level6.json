@@ -1,0 +1,212 @@
+{
+  "name": "Level 6 - Crystal Caverns",
+  "theme": "forest",
+  "par_time": 160,
+  "checkpoints": [
+    [810, 500],
+    [1660, 500],
+    [2860, 500],
+    [4160, 500]
+  ],
+  "player_start": [150, 500],
+  "world_width": 5600,
+  "world_height": 650,
+  "exit": [5500, 380, 60, 120],
+  "objectives": [
+    {
+      "id": "defeat_six",
+      "type": "enemy_defeated",
+      "target": 6,
+      "text": "Defeat 6 enemies",
+      "required": true
+    },
+    {
+      "id": "defeat_all",
+      "type": "enemy_defeated",
+      "target": 8,
+      "text": "Defeat every enemy",
+      "required": false
+    },
+    {
+      "id": "coins",
+      "type": "coin_collected",
+      "target": 15,
+      "text": "Collect 15 coins",
+      "required": false
+    }
+  ],
+  "tiles": [
+    {
+      "rect": [0, 500, 650, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [800, 500, 450, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [1250, 620, 400, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1250, 500, 400, 120],
+      "type": "lava"
+    },
+    {
+      "rect": [1330, 440, 100, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1480, 400, 100, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [1650, 500, 600, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [2400, 500, 300, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [2850, 500, 300, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [3300, 500, 700, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [3500, 430, 120, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [3700, 380, 120, 30],
+      "type": "ground"
+    },
+    {
+      "rect": [4150, 500, 1450, 150],
+      "type": "ground"
+    },
+    {
+      "rect": [4400, 480, 80, 20],
+      "type": "lava"
+    },
+    {
+      "rect": [4800, 480, 80, 20],
+      "type": "lava"
+    }
+  ],
+  "coins": [
+    {
+      "x": 200,
+      "y": 450,
+      "count": 3,
+      "dx": 50
+    },
+    [1380, 390],
+    [1530, 350],
+    {
+      "x": 1700,
+      "y": 450,
+      "count": 4,
+      "dx": 50
+    },
+    {
+      "x": 2420,
+      "y": 450,
+      "count": 3,
+      "dx": 50
+    },
+    [3560, 380],
+    [3760, 330],
+    {
+      "x": 4950,
+      "y": 450,
+      "count": 5,
+      "dx": 50
+    }
+  ],
+  "pads": [
+    {
+      "type": "speed",
+      "x": 830,
+      "y": 500
+    },
+    {
+      "type": "spring",
+      "x": 1200,
+      "y": 500
+    },
+    {
+      "type": "jump",
+      "x": 2650,
+      "y": 500
+    },
+    {
+      "type": "speed",
+      "x": 3320,
+      "y": 500
+    },
+    {
+      "type": "jump",
+      "x": 4170,
+      "y": 500
+    }
+  ],
+  "lucky_blocks": [
+    [1400, 300],
+    [3600, 300],
+    [5100, 300]
+  ],
+  "enemies": [
+    {
+      "type": "walker",
+      "x": 400,
+      "y": 500,
+      "patrol": [350, 600]
+    },
+    {
+      "type": "hopper",
+      "x": 1000,
+      "y": 500,
+      "patrol": [850, 1200]
+    },
+    {
+      "type": "walker",
+      "x": 1900,
+      "y": 500,
+      "patrol": [1700, 2200]
+    },
+    {
+      "type": "flyer",
+      "x": 2550,
+      "y": 375,
+      "patrol": [2420, 2680]
+    },
+    {
+      "type": "hopper",
+      "x": 2950,
+      "y": 500,
+      "patrol": [2860, 3100]
+    },
+    {
+      "type": "walker",
+      "x": 3500,
+      "y": 500,
+      "patrol": [3350, 3950]
+    },
+    {
+      "type": "flyer",
+      "x": 4600,
+      "y": 375,
+      "patrol": [4300, 4900]
+    },
+    {
+      "type": "walker",
+      "x": 5200,
+      "y": 500,
+      "patrol": [5000, 5400]
+    }
+  ]
+}
