@@ -1,19 +1,21 @@
 [
   {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 34.69,
-    "par_time": 115,
-    "time_ratio": 0.302,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 3
+    "level": "Level 3 - Frostbite Gauntlet",
+    "time": 35.82,
+    "par_time": 135,
+    "time_ratio": 0.265,
+    "deaths": 2,
+    "death_causes": {
+      "lava": 2
     },
-    "total_defeats": 3,
+    "damage_taken": 110,
+    "defeats": {
+      "stomp": 5
+    },
+    "total_defeats": 5,
     "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 25,
+    "objectives_total": 3,
+    "coins": 17,
     "coins_total": 25,
     "lucky_blocks": 2,
     "buffs_used": {
@@ -21,187 +23,65 @@
       "jump": 1
     },
     "completed": true,
-    "when": "2026-10-23 21:05:42"
+    "when": "2026-12-09 10:04:40"
   },
   {
     "level": "Level 3 - Frostbite Gauntlet",
-    "time": 18.5,
+    "time": 31.24,
     "par_time": 135,
-    "time_ratio": 0.137,
+    "time_ratio": 0.231,
     "deaths": 0,
     "death_causes": {},
-    "damage_taken": 85,
+    "damage_taken": 45,
     "defeats": {
       "stomp": 6
     },
     "total_defeats": 6,
     "objectives_done": 2,
     "objectives_total": 3,
-    "coins": 12,
-    "coins_total": 19,
+    "coins": 17,
+    "coins_total": 25,
     "lucky_blocks": 2,
     "buffs_used": {
-      "speed": 4,
+      "speed": 2,
       "jump": 1
     },
     "completed": true,
-    "when": "2026-10-23 21:06:01"
+    "when": "2026-12-09 10:05:13"
   },
   {
-    "level": "Level 1 - First Steps",
-    "time": 63.64,
-    "par_time": 100,
-    "time_ratio": 0.636,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-25 10:01:42"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 27.81,
-    "par_time": 115,
-    "time_ratio": 0.242,
+    "level": "Level 3 - Frostbite Gauntlet",
+    "time": 41.67,
+    "par_time": 135,
+    "time_ratio": 0.309,
     "deaths": 0,
     "death_causes": {},
-    "damage_taken": 60,
+    "damage_taken": 20,
     "defeats": {
-      "stomp": 3
+      "stomp": 7
     },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 27,
-    "coins_total": 28,
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 22,
+    "coins_total": 22,
     "lucky_blocks": 2,
     "buffs_used": {
-      "speed": 1,
+      "speed": 2,
       "jump": 2
     },
     "completed": true,
-    "when": "2026-10-25 10:02:11"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 19.17,
-    "par_time": 135,
-    "time_ratio": 0.142,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 6
-    },
-    "total_defeats": 6,
-    "objectives_done": 2,
-    "objectives_total": 3,
-    "coins": 12,
-    "coins_total": 19,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 3,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-25 10:02:31"
+    "when": "2026-12-09 10:05:56"
   },
   {
     "level": "Level 1 - First Steps",
-    "time": 51.77,
+    "time": 19.79,
     "par_time": 100,
-    "time_ratio": 0.518,
-    "deaths": 3,
-    "death_causes": {
-      "lava": 3
-    },
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-11-03 09:32:38"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 24.61,
-    "par_time": 100,
-    "time_ratio": 0.246,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 30,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-03 09:35:01"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 83.34,
-    "par_time": 100,
-    "time_ratio": 0.833,
+    "time_ratio": 0.198,
     "deaths": 1,
     "death_causes": {
       "abyss": 1
     },
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-11-03 12:35:29"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 2986.08,
-    "par_time": 100,
-    "time_ratio": 29.861,
-    "deaths": 0,
-    "death_causes": {},
     "damage_taken": 20,
     "defeats": {
       "stomp": 4
@@ -211,42 +91,19 @@
     "objectives_total": 2,
     "coins": 25,
     "coins_total": 29,
-    "lucky_blocks": 1,
+    "lucky_blocks": 2,
     "buffs_used": {
-      "speed": 1,
+      "speed": 2,
       "jump": 1
     },
     "completed": true,
-    "when": "2026-11-03 14:10:35"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 35.15,
-    "par_time": 100,
-    "time_ratio": 0.352,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 34,
-    "coins_total": 35,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:19:39"
+    "when": "2026-12-09 10:23:40"
   },
   {
     "level": "Level 2 - Moonlit Ledges",
-    "time": 28.21,
+    "time": 26.87,
     "par_time": 115,
-    "time_ratio": 0.245,
+    "time_ratio": 0.234,
     "deaths": 0,
     "death_causes": {},
     "damage_taken": 20,
@@ -256,24 +113,201 @@
     "total_defeats": 3,
     "objectives_done": 2,
     "objectives_total": 2,
-    "coins": 22,
-    "coins_total": 25,
+    "coins": 27,
+    "coins_total": 31,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 1,
+      "jump": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:24:07"
+  },
+  {
+    "level": "Level 3 - Frostbite Gauntlet",
+    "time": 16.1,
+    "par_time": 135,
+    "time_ratio": 0.119,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 40,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 12,
+    "coins_total": 22,
     "lucky_blocks": 2,
     "buffs_used": {
       "speed": 2,
       "jump": 2
     },
     "completed": true,
-    "when": "2026-11-04 10:20:08"
+    "when": "2026-12-09 10:24:24"
+  },
+  {
+    "level": "Level 4 - Sunbaked Dunes",
+    "time": 52.84,
+    "par_time": 140,
+    "time_ratio": 0.377,
+    "deaths": 1,
+    "death_causes": {
+      "abyss": 1
+    },
+    "damage_taken": 65,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 18,
+    "coins_total": 18,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:25:18"
+  },
+  {
+    "level": "Level 5 - Mossy Hollow",
+    "time": 21.37,
+    "par_time": 150,
+    "time_ratio": 0.142,
+    "deaths": 1,
+    "death_causes": {
+      "abyss": 1
+    },
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 1,
+    "objectives_total": 3,
+    "coins": 9,
+    "coins_total": 17,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:25:40"
+  },
+  {
+    "level": "Level 6 - Crystal Caverns",
+    "time": 26.16,
+    "par_time": 160,
+    "time_ratio": 0.164,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 45,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 2,
+    "objectives_total": 3,
+    "coins": 15,
+    "coins_total": 19,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:26:06"
+  },
+  {
+    "level": "Level 7 - Skybridge Run",
+    "time": 54.28,
+    "par_time": 150,
+    "time_ratio": 0.362,
+    "deaths": 4,
+    "death_causes": {
+      "enemy": 1,
+      "abyss": 3
+    },
+    "damage_taken": 125,
+    "defeats": {
+      "stomp": 6
+    },
+    "total_defeats": 6,
+    "objectives_done": 2,
+    "objectives_total": 3,
+    "coins": 17,
+    "coins_total": 17,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "jump": 4,
+      "speed": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:27:01"
+  },
+  {
+    "level": "Level 8 - Magma Run",
+    "time": 24.57,
+    "par_time": 170,
+    "time_ratio": 0.145,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 8
+    },
+    "total_defeats": 8,
+    "objectives_done": 1,
+    "objectives_total": 3,
+    "coins": 15,
+    "coins_total": 20,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:27:26"
+  },
+  {
+    "level": "Level 9 - Blizzard Summit",
+    "time": 34.9,
+    "par_time": 200,
+    "time_ratio": 0.174,
+    "deaths": 1,
+    "death_causes": {
+      "lava": 1
+    },
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 11
+    },
+    "total_defeats": 11,
+    "objectives_done": 2,
+    "objectives_total": 3,
+    "coins": 21,
+    "coins_total": 27,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 3
+    },
+    "completed": true,
+    "when": "2026-12-09 10:28:02"
   },
   {
     "level": "Level 1 - First Steps",
-    "time": 51.35,
+    "time": 90.37,
     "par_time": 100,
-    "time_ratio": 0.513,
-    "deaths": 4,
+    "time_ratio": 0.904,
+    "deaths": 3,
     "death_causes": {
-      "lava": 4
+      "lava": 3
     },
     "damage_taken": 0,
     "defeats": {
@@ -286,19 +320,245 @@
     "coins_total": 32,
     "lucky_blocks": 2,
     "buffs_used": {
-      "speed": 2
+      "speed": 1,
+      "jump": 1
     },
     "completed": true,
-    "when": "2026-11-04 10:21:10"
+    "when": "2026-12-09 10:30:26"
   },
   {
     "level": "Level 2 - Moonlit Ledges",
-    "time": 42.43,
+    "time": 57.38,
     "par_time": 115,
-    "time_ratio": 0.369,
+    "time_ratio": 0.499,
     "deaths": 0,
     "death_causes": {},
-    "damage_taken": 45,
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 3
+    },
+    "total_defeats": 3,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 28,
+    "coins_total": 28,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 1,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:31:25"
+  },
+  {
+    "level": "Level 3 - Frostbite Gauntlet",
+    "time": 48.68,
+    "par_time": 135,
+    "time_ratio": 0.361,
+    "deaths": 2,
+    "death_causes": {
+      "lava": 2
+    },
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 25,
+    "coins_total": 25,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 2,
+      "jump": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:32:16"
+  },
+  {
+    "level": "Level 4 - Sunbaked Dunes",
+    "time": 67.25,
+    "par_time": 140,
+    "time_ratio": 0.48,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 18,
+    "coins_total": 18,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 3,
+      "jump": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:33:24"
+  },
+  {
+    "level": "Level 5 - Mossy Hollow",
+    "time": 35.29,
+    "par_time": 150,
+    "time_ratio": 0.235,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 8
+    },
+    "total_defeats": 8,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 17,
+    "coins_total": 17,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 2,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:34:02"
+  },
+  {
+    "level": "Level 6 - Crystal Caverns",
+    "time": 33.32,
+    "par_time": 160,
+    "time_ratio": 0.208,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 8
+    },
+    "total_defeats": 8,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 22,
+    "coins_total": 22,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 2,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:34:37"
+  },
+  {
+    "level": "Level 7 - Skybridge Run",
+    "time": 42.52,
+    "par_time": 150,
+    "time_ratio": 0.283,
+    "deaths": 1,
+    "death_causes": {
+      "abyss": 1
+    },
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 8
+    },
+    "total_defeats": 8,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 20,
+    "coins_total": 20,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "jump": 3,
+      "speed": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:35:20"
+  },
+  {
+    "level": "Level 8 - Magma Run",
+    "time": 41.21,
+    "par_time": 170,
+    "time_ratio": 0.242,
+    "deaths": 2,
+    "death_causes": {
+      "lava": 2
+    },
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 9
+    },
+    "total_defeats": 9,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 19,
+    "coins_total": 20,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 4,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:36:02"
+  },
+  {
+    "level": "Level 9 - Blizzard Summit",
+    "time": 62.6,
+    "par_time": 200,
+    "time_ratio": 0.313,
+    "deaths": 1,
+    "death_causes": {
+      "lava": 1
+    },
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 12
+    },
+    "total_defeats": 12,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 26,
+    "coins_total": 27,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 5,
+      "jump": 4
+    },
+    "completed": true,
+    "when": "2026-12-09 10:37:06"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 43.23,
+    "par_time": 100,
+    "time_ratio": 0.432,
+    "deaths": 2,
+    "death_causes": {
+      "lava": 2
+    },
+    "damage_taken": 60,
+    "defeats": {
+      "stomp": 4
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 32,
+    "coins_total": 32,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:54:47"
+  },
+  {
+    "level": "Level 2 - Moonlit Ledges",
+    "time": 34.8,
+    "par_time": 115,
+    "time_ratio": 0.303,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 20,
     "defeats": {
       "stomp": 3
     },
@@ -313,316 +573,25 @@
       "jump": 1
     },
     "completed": true,
-    "when": "2026-11-04 10:21:54"
+    "when": "2026-12-09 10:55:25"
   },
   {
     "level": "Level 3 - Frostbite Gauntlet",
-    "time": 23.98,
+    "time": 32.58,
     "par_time": 135,
-    "time_ratio": 0.178,
-    "deaths": 4,
-    "death_causes": {
-      "lava": 2,
-      "abyss": 2
-    },
-    "damage_taken": 45,
-    "defeats": {
-      "stomp": 5
-    },
-    "total_defeats": 5,
-    "objectives_done": 2,
-    "objectives_total": 3,
-    "coins": 16,
-    "coins_total": 22,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 3,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:22:20"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 35.0,
-    "par_time": 100,
-    "time_ratio": 0.35,
-    "deaths": 3,
-    "death_causes": {
-      "lava": 3
-    },
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:23:16"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 34.38,
-    "par_time": 115,
-    "time_ratio": 0.299,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 30,
-    "coins_total": 31,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:23:52"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 25.3,
-    "par_time": 135,
-    "time_ratio": 0.187,
+    "time_ratio": 0.241,
     "deaths": 2,
     "death_causes": {
       "lava": 2
     },
-    "damage_taken": 85,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 3,
-    "objectives_total": 3,
-    "coins": 14,
-    "coins_total": 22,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 2
-    },
-    "completed": true,
-    "when": "2026-11-04 10:24:18"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 18.17,
-    "par_time": 100,
-    "time_ratio": 0.182,
-    "deaths": 0,
-    "death_causes": {},
     "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 27,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:35:30"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 27.13,
-    "par_time": 115,
-    "time_ratio": 0.236,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 28,
-    "coins_total": 28,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:35:57"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 17.92,
-    "par_time": 135,
-    "time_ratio": 0.133,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 40,
     "defeats": {
       "stomp": 6
     },
     "total_defeats": 6,
     "objectives_done": 2,
     "objectives_total": 3,
-    "coins": 15,
-    "coins_total": 22,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-04 10:36:16"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 24.28,
-    "par_time": 100,
-    "time_ratio": 0.243,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 34,
-    "coins_total": 35,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-11-09 15:15:00"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 642.51,
-    "par_time": 115,
-    "time_ratio": 5.587,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 24,
-    "coins_total": 25,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-09 15:25:46"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 20.64,
-    "par_time": 135,
-    "time_ratio": 0.153,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 85,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 3,
-    "objectives_total": 3,
-    "coins": 15,
-    "coins_total": 22,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 2
-    },
-    "completed": true,
-    "when": "2026-11-09 15:26:07"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 20.41,
-    "par_time": 100,
-    "time_ratio": 0.204,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-11-11 10:24:32"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 27.82,
-    "par_time": 115,
-    "time_ratio": 0.242,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 27,
-    "coins_total": 28,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-11-11 10:25:00"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 17.77,
-    "par_time": 135,
-    "time_ratio": 0.132,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 45,
-    "defeats": {
-      "stomp": 6
-    },
-    "total_defeats": 6,
-    "objectives_done": 2,
-    "objectives_total": 3,
-    "coins": 15,
+    "coins": 22,
     "coins_total": 22,
     "lucky_blocks": 2,
     "buffs_used": {
@@ -630,109 +599,156 @@
       "jump": 1
     },
     "completed": true,
-    "when": "2026-11-11 10:25:18"
+    "when": "2026-12-09 10:55:59"
   },
   {
-    "level": "Level 1 - First Steps",
-    "time": 41.11,
-    "par_time": 100,
-    "time_ratio": 0.411,
+    "level": "Level 4 - Sunbaked Dunes",
+    "time": 81.7,
+    "par_time": 140,
+    "time_ratio": 0.584,
+    "deaths": 4,
+    "death_causes": {
+      "abyss": 4
+    },
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 7
+    },
+    "total_defeats": 7,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 18,
+    "coins_total": 18,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 5,
+      "jump": 1
+    },
+    "completed": true,
+    "when": "2026-12-09 10:57:21"
+  },
+  {
+    "level": "Level 5 - Mossy Hollow",
+    "time": 24.48,
+    "par_time": 150,
+    "time_ratio": 0.163,
     "deaths": 1,
     "death_causes": {
       "lava": 1
     },
-    "damage_taken": 60,
+    "damage_taken": 0,
     "defeats": {
-      "stomp": 4
+      "stomp": 7
     },
-    "total_defeats": 4,
+    "total_defeats": 7,
     "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 30,
-    "coins_total": 32,
+    "objectives_total": 3,
+    "coins": 18,
+    "coins_total": 23,
     "lucky_blocks": 2,
     "buffs_used": {
-      "jump": 1,
-      "speed": 1
+      "speed": 2,
+      "jump": 1
     },
     "completed": true,
-    "when": "2026-11-11 11:25:36"
+    "when": "2026-12-09 10:57:47"
   },
   {
-    "level": "Level 1 - First Steps",
-    "time": 41.77,
-    "par_time": 100,
-    "time_ratio": 0.418,
-    "deaths": 5,
-    "death_causes": {
-      "lava": 3,
-      "abyss": 2
-    },
-    "damage_taken": 60,
+    "level": "Level 6 - Crystal Caverns",
+    "time": 35.69,
+    "par_time": 160,
+    "time_ratio": 0.223,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 65,
     "defeats": {
-      "stomp": 4
+      "stomp": 7
     },
-    "total_defeats": 4,
+    "total_defeats": 7,
     "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 29,
-    "coins_total": 29,
-    "lucky_blocks": 2,
+    "objectives_total": 3,
+    "coins": 22,
+    "coins_total": 22,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 2,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:58:23"
+  },
+  {
+    "level": "Level 7 - Skybridge Run",
+    "time": 29.09,
+    "par_time": 150,
+    "time_ratio": 0.194,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 6
+    },
+    "total_defeats": 6,
+    "objectives_done": 2,
+    "objectives_total": 3,
+    "coins": 15,
+    "coins_total": 20,
+    "lucky_blocks": 1,
     "buffs_used": {
       "jump": 2,
       "speed": 1
     },
     "completed": true,
-    "when": "2026-12-01 12:37:27"
+    "when": "2026-12-09 10:58:53"
   },
   {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 42.56,
-    "par_time": 115,
-    "time_ratio": 0.37,
-    "deaths": 3,
-    "death_causes": {
-      "lava": 3
-    },
-    "damage_taken": 65,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 25,
-    "coins_total": 25,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 3,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-12-01 12:38:12"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 18.92,
-    "par_time": 135,
-    "time_ratio": 0.14,
+    "level": "Level 8 - Magma Run",
+    "time": 28.23,
+    "par_time": 170,
+    "time_ratio": 0.166,
     "deaths": 0,
     "death_causes": {},
-    "damage_taken": 65,
+    "damage_taken": 25,
     "defeats": {
-      "stomp": 6
+      "stomp": 9
     },
-    "total_defeats": 6,
+    "total_defeats": 9,
+    "objectives_done": 3,
+    "objectives_total": 3,
+    "coins": 19,
+    "coins_total": 20,
+    "lucky_blocks": 1,
+    "buffs_used": {
+      "speed": 2,
+      "jump": 2
+    },
+    "completed": true,
+    "when": "2026-12-09 10:59:22"
+  },
+  {
+    "level": "Level 9 - Blizzard Summit",
+    "time": 38.36,
+    "par_time": 200,
+    "time_ratio": 0.192,
+    "deaths": 1,
+    "death_causes": {
+      "lava": 1
+    },
+    "damage_taken": 50,
+    "defeats": {
+      "stomp": 11
+    },
+    "total_defeats": 11,
     "objectives_done": 2,
     "objectives_total": 3,
-    "coins": 15,
-    "coins_total": 22,
+    "coins": 24,
+    "coins_total": 27,
     "lucky_blocks": 2,
     "buffs_used": {
       "speed": 2,
-      "jump": 1
+      "jump": 2
     },
     "completed": true,
-    "when": "2026-12-01 12:38:32"
+    "when": "2026-12-09 11:00:02"
   }
 ]

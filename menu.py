@@ -9,6 +9,7 @@ class MainMenu:
         cx = width // 2
         self.play_button = Button("Play", (cx, 330))
         self.quit_button = Button("Quit", (cx, 410))
+        self.level_button = Button("Choose Level", (cx, 490))
         self.fullscreen_button = Button("Fullscreen: Off", (width - 150, height - 40), size=(250, 44))
         self.title_font = pygame.font.Font(None, 110)
         self.sub_font = pygame.font.Font(None, 34)
@@ -41,9 +42,10 @@ class MainMenu:
             background.draw(screen, t * 60, 0, t)  # the scenery slowly drifts by
         else:
             screen.fill((30, 35, 70))
-        self._text(screen, self.title_font, "Bean With A Dream", (255, 255, 255), (self.width // 2, 170))
-        self._text(screen, self.sub_font, "A platformer that adapts to you", (255, 255, 255), (self.width // 2, 240))
+        self._text(screen, self.title_font, "Bean With A Dream", (193, 198, 200), (self.width // 2, 170))
+        self._text(screen, self.sub_font, "A platformer that adapts to you", (138, 141, 143), (self.width // 2, 240))
         self.play_button.draw(screen)
+        self.level_button.draw(screen)
         self.quit_button.draw(screen)
         self.fullscreen_button.draw(screen)
         self._text(screen, self.sub_font, "Enter play  |  A / D move  |  Space jump  |  F fullscreen",

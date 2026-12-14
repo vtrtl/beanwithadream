@@ -568,7 +568,7 @@ def draw_exit(screen, r, unlocked, t):
         pygame.draw.circle(glow, (255, 230, 120, 70), (glow_r, glow_r), glow_r)
         screen.blit(glow, (r.centerx - glow_r, r.centery - glow_r))
     frame = (90, 60, 30)
-    fill = (240, 200, 60) if unlocked else (110, 110, 125)
+    fill = (240, 0, 0) if unlocked else (110, 110, 125)
     pygame.draw.rect(screen, frame, r.inflate(10, 10),
                      border_top_left_radius=r.width // 2 + 5, border_top_right_radius=r.width // 2 + 5)
     pygame.draw.rect(screen, fill, r,
