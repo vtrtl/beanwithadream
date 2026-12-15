@@ -3,7 +3,7 @@ import math
 import pygame
 from tile import Tile
 from enemy import create_enemy
-from items import Coin, Pad, LuckyBlock, MovingPlatform
+from items import Coin, Pad, LuckyBlock, MovingPlatform, LootChest
 from themes import THEMES, DEFAULT_THEME
 import visuals
 

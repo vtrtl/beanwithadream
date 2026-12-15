@@ -2,7 +2,7 @@
 import math
 import pygame
 import visuals
-
+import random
 
 class Coin:
     def __init__(self, x, y):
@@ -92,3 +92,64 @@ class MovingPlatform:
         self.rect.x = round(self.start[0] + (self.end[0] - self.start[0]) * s)
         self.rect.y = round(self.start[1] + (self.end[1] - self.start[1]) * s)
         self.delta = (self.rect.x - before[0], self.rect.y - before[1])
+class LootChest:
+    WEIGHTS = {
+        "common": 60,
+        "rare": 25,
+        "epic": 12,
+        "legendary": 3
+    }
+
+    COLOURS = {
+        "common": (160, 110, 60),
+        "rare": (60, 130, 230),
+        "epic": (160, 70, 220),
+        "legendary": (255, 215, 60)
+    }
+
+    def __init__(self, x, y):
+        self.rect = pygame.Rect(x - 30, y - 40, 60, 40)
+        self.opened = False
+        self.rarity = None
+
+    def open(self):
+        if self.opened:
+            return None
+
+        self.opened = True
+
+        self.rarity = random.choices(
+            list(self.WEIGHTS),
+            weights=list(self.WEIGHTS.values())
+        )[0]
+
+        return self.rarity
+
+    def draw(self, screen, camera):
+        r = camera.apply(self.rect)
+
+        colour = self.COLOURS.get(self.rarity, (150, 100, 50))
+
+        # chest body
+        pygame.draw.rect(screen, colour, r, border_radius=5)
+        pygame.draw.rect(screen, (45, 30, 20), r, 3, border_radius=5)
+
+        # golden bands
+        for x in (r.x + 10, r.right - 16):
+            pygame.draw.rect(screen, (220, 180, 70),
+                             (x, r.y, 6, r.height))
+
+        # chest lid
+        lid = pygame.Rect(r.x, r.y, r.width, 15)
+
+        if self.opened:
+            lid.y -= 18
+
+        pygame.draw.rect(screen, colour, lid, border_radius=5)
+        pygame.draw.rect(screen, (45, 30, 20), lid, 3, border_radius=5)
+
+        if not self.opened:
+            lock = pygame.Rect(0, 0, 12, 14)
+            lock.center = r.center
+            pygame.draw.rect(screen, (255, 215, 80), lock,
+                             border_radius=3)

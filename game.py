@@ -1,4 +1,3 @@
-from asyncio import events
 import random
 import pygame
 import time
@@ -8,12 +7,13 @@ from camera import Camera
 from objective import ObjectiveTracker
 from performance import LevelPerformance, PerformanceHistory
 from menu import MainMenu
+from save_manager import SaveManager
+from level_select import LevelSelect
+from shop import Shop
 from level_complete import LevelCompleteScreen
 import visuals
 from visuals import Background, ParticleSystem, make_ambient
 from themes import THEME_NAMES
-from save_manager import SaveManager
-from level_select import LevelSelect
 
 
 class Game:
@@ -38,9 +38,7 @@ class Game:
         self.clock = pygame.time.Clock()
         self.hud_font = pygame.font.Font(None, 32)
         self.small_font = pygame.font.Font(None, 26)
-        self.menu = MainMenu(self.width, self.height)
-        self.progress = SaveManager()
-        self.level_select = LevelSelect(self.width, self.height, self.LEVELS, self.progress)
+
         self.menu_background = Background(self.width, self.height)  # menu always uses forest
         self.background = self.menu_background
         self.ambient = None
@@ -51,10 +49,13 @@ class Game:
         self.hud_panel = pygame.Surface((300, 100), pygame.SRCALPHA)
         pygame.draw.rect(self.hud_panel, (20, 20, 40, 120), self.hud_panel.get_rect(), border_radius=12)
 
-        # states: "menu", "playing", "level_complete"
+        # states: "menu", "level_select", "shop", "playing", "level_complete"
         self.state = "menu"
         self.running = True
         self.menu = MainMenu(self.width, self.height)
+        self.progress = SaveManager()
+        self.shop = Shop(self.width, self.height, self.progress)
+        self.level_select = LevelSelect(self.width, self.height, self.LEVELS, self.progress)
         self.complete_screen = LevelCompleteScreen(self.width, self.height)
 
         # per-level data (filled in by start_level)
@@ -86,6 +87,13 @@ class Game:
         self.apply_theme()
         start_x, start_y = self.level.data["player_start"]
         self.player = Player(start_x, start_y)
+
+        # apply purchased upgrades
+        upgrades = self.progress.upgrades
+        self.player.max_health += upgrades["health"] * 20
+        self.player.health = self.player.max_health
+        self.player.speed *= 1 + upgrades["speed"] * 0.05
+        self.player.jump_strength *= 1 + upgrades["jump"] * 0.05
         self.camera = Camera(self.width, self.height)
         self.objectives = ObjectiveTracker(self.level.data.get("objectives", []))
         self.particles = ParticleSystem()
@@ -134,6 +142,8 @@ class Game:
                 self.run_menu(events)
             elif self.state == "level_select":
                 self.run_level_select(events)
+            elif self.state == "shop":
+                self.run_shop(events)
             elif self.state == "playing":
                 self.run_playing(events, dt)
             elif self.state == "level_complete":
@@ -146,29 +156,35 @@ class Game:
     # ------------------------------------------------------------ menu
     def run_menu(self, events):
         action = self.menu.handle(events)
-
         if action == "play":
             self.state = "level_select"
             return
-
+        if action == "shop":
+            self.shop.message = ""
+            self.state = "shop"
+            return
         if action == "quit":
             self.running = False
             return
-
         self.menu.draw(self.screen, self.menu_background, self.anim_time)
 
-    #------------------------------------------------------------ level select
-    def run_level_select(self, events):
-        action = self.level_select.handle(events)
-
+    # ------------------------------------------------------------ shop
+    def run_shop(self, events):
+        action = self.shop.handle(events)
         if action == "back":
             self.state = "menu"
             return
+        self.shop.draw(self.screen, self.menu_background, self.anim_time)
 
+    # ------------------------------------------------------------ level select
+    def run_level_select(self, events):
+        action = self.level_select.handle(events)
+        if action == "back":
+            self.state = "menu"
+            return
         if isinstance(action, int):
             self.start_level(action)
             return
-
         self.level_select.draw(self.screen, self.menu_background, self.anim_time)
 
     # ------------------------------------------------------------ level complete

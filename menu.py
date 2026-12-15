@@ -7,16 +7,19 @@ class MainMenu:
         self.width = width
         self.height = height
         cx = width // 2
-        self.play_button = Button("Level select", (cx, 330))
-        self.quit_button = Button("Quit", (cx, 410))
+        self.play_button = Button("Select Level", (cx, 330))
+        self.shop_button = Button("Shop", (cx, 410))
+        self.quit_button = Button("Quit", (cx, 490))
         self.title_font = pygame.font.Font(None, 110)
         self.sub_font = pygame.font.Font(None, 34)
 
     def handle(self, events):
-        """Returns "play", "quit" or None."""
+        """Returns "play", "shop", "quit" or None."""
         for event in events:
             if self.play_button.clicked(event):
                 return "play"
+            if self.shop_button.clicked(event):
+                return "shop"
             if self.quit_button.clicked(event):
                 return "quit"
             if event.type == pygame.KEYDOWN and event.key in (pygame.K_RETURN, pygame.K_SPACE):
@@ -35,9 +38,13 @@ class MainMenu:
             background.draw(screen, t * 60, 0, t)  # the scenery slowly drifts by
         else:
             screen.fill((30, 35, 70))
+
         self._text(screen, self.title_font, "Bean With A Dream", (255, 255, 255), (self.width // 2, 170))
         self._text(screen, self.sub_font, "A platformer that adapts to you", (255, 255, 255), (self.width // 2, 240))
+
         self.play_button.draw(screen)
+        self.shop_button.draw(screen)
         self.quit_button.draw(screen)
-        self._text(screen, self.sub_font, "Enter to play  |  A / D move  |  Space jump",
+
+        self._text(screen, self.sub_font, "Enter to select level  |  A / D move  |  Space jump",
                    (255, 255, 255), (self.width // 2, self.height - 40))
