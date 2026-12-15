@@ -631,5 +631,34 @@
     "secrets_total": 2,
     "completed": true,
     "when": "2026-12-15 19:09:54"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 25.89,
+    "par_time": 100,
+    "time_ratio": 0.259,
+    "deaths": 1,
+    "death_causes": {
+      "lava": 1
+    },
+    "damage_taken": 0,
+    "defeats": {
+      "fireball": 1,
+      "stomp": 2,
+      "slam": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 90,
+    "coins_total": 90,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 1
+    },
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-15 19:15:38"
   }
 ]

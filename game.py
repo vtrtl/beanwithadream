@@ -2,6 +2,7 @@ import random
 import pygame
 import time
 from player import Player
+from abilities import Abilities
 from level import Level
 from camera import Camera
 from objective import ObjectiveTracker
@@ -87,6 +88,7 @@ class Game:
         self.apply_theme()
         start_x, start_y = self.level.data["player_start"]
         self.player = Player(start_x, start_y)
+        self.abilities = Abilities()
 
         # apply purchased upgrades
         upgrades = self.progress.upgrades
@@ -216,6 +218,11 @@ class Game:
                 self.hint_text = f"Theme: {name}"
                 self.hint_timer = 1.5
 
+            if event.type == pygame.KEYDOWN:
+                message = self.abilities.activate(event.key, self.player)
+                if message:
+                    self.show_hint(message)
+
         self.update_playing(dt)
         if self.state == "playing":
             self.draw_playing()
@@ -279,7 +286,8 @@ class Game:
                 p.add_buff(kind, 15)
                 self.perf.record_buff(kind)
 
-        self.show_hint(f"{rarity.title()} chest! +{coins} coins", 3)
+        unlocked = self.abilities.unlock("shield")
+        self.show_hint(f"{rarity.title()} chest! +{coins} coins" + (" | Shield unlocked (F)" if unlocked else ""), 3)
         self.particles.emit(chest.rect.centerx, chest.rect.top,
                             [chest.COLOURS[rarity], (255, 255, 255)],
                             count=25, speed=180, up=200)
@@ -289,7 +297,8 @@ class Game:
             if not secret.update(dt, self.player):
                 continue
             self.perf.record_secret()
-            self.show_hint("Secret Discovered!", 3)
+            self.abilities.unlock("slam")
+            self.show_hint("Secret Discovered! Ground slam unlocked (E)", 3)
             self.particles.emit(
                 secret.rect.centerx, secret.rect.centery,
                 [(255, 215, 80), (255, 255, 255)],
@@ -300,7 +309,8 @@ class Game:
                     self.perf.record_coin()
                     self.objectives.on_event("coin_collected")
                 self.perf.coins_total += 25
-                self.show_hint("All secrets discovered! +25 coins", 3)
+                self.abilities.unlock("freeze")
+                self.show_hint("All secrets discovered! +25 coins | Time freeze (R)", 3)
 
     def handle_items(self):
         """Coins, pads and lucky blocks: everything the player touches or bumps into."""
@@ -349,7 +359,42 @@ class Game:
                     self.perf.record_lucky_block()
                     self.lucky_reward(block)
 
+    def ability_hit(self, enemy, amount, kind):
+        if enemy.take_damage(amount):
+            self.level.enemies.remove(enemy)
+            self.objectives.on_event("enemy_defeated")
+            self.perf.record_defeat(kind)
+        self.particles.emit(enemy.rect.centerx, enemy.rect.centery,
+                            [(255, 120, 60), (255, 230, 100)],
+                            count=12, speed=150, up=100)
+
+    def update_abilities(self, dt):
+        a = self.abilities
+        p = self.player
+        for ball in list(a.fireballs):
+            ball.update(dt)
+            if ball.life <= 0 or any(ball.rect.colliderect(r) for r in self.level.solids()):
+                a.fireballs.remove(ball)
+                continue
+            for enemy in list(self.level.enemies):
+                if ball.rect.colliderect(enemy.rect):
+                    self.ability_hit(enemy, 1, "fireball")
+                    a.fireballs.remove(ball)
+                    break
+        if a.slamming and p.in_water:
+            a.slamming = False
+        if a.slamming and p.on_ground:
+            a.slamming = False
+            area = pygame.Rect(p.rect.centerx - 150, p.rect.bottom - 100, 300, 130)
+            for enemy in list(self.level.enemies):
+                if area.colliderect(enemy.rect):
+                    self.ability_hit(enemy, 2, "slam")
+            self.particles.emit(p.rect.centerx, p.rect.bottom,
+                                [(255, 210, 100), (180, 150, 110)],
+                                count=24, speed=220, up=100)
+
     def update_playing(self, dt):
+        self.abilities.update(dt)
         self.perf.tick(dt)
         if self.hint_timer > 0:
             self.hint_timer -= dt
@@ -375,11 +420,14 @@ class Game:
                 )
 
         self.level.update_items(dt)
-        self.level.update_movers(dt, p)  # moves the platforms and carries the player
+        if self.abilities.freeze <= 0:
+            self.level.update_movers(dt, p)  # moves the platforms and carries the player
 
         was_on_ground = p.on_ground
         prev_vy = p.velocity_y
         p.move(self.level.solids(), dt, self.level.data["world_width"])
+        if not dead and p.respawn_lock <= 0:
+            self.update_abilities(dt)
 
         if p.respawn_lock <= 0:
             self.handle_items()
@@ -420,7 +468,8 @@ class Game:
 
         # enemies: patrol, then contact (stomp from above, otherwise take damage)
         for enemy in list(self.level.enemies):
-            enemy.update(dt, p.rect)
+            if self.abilities.freeze <= 0:
+                enemy.update(dt, p.rect)
             if dead or p.respawn_lock > 0:
                 continue
             if not p.rect.colliderect(enemy.rect):
@@ -437,7 +486,7 @@ class Game:
                         count=18, speed=220, up=120, size=(3, 7),
                     )
                 p.bounce()
-            elif p.take_damage(enemy.damage):
+            elif self.abilities.shield <= 0 and p.take_damage(enemy.damage):
                 self.perf.record_damage(enemy.damage)
                 self.particles.emit(
                     p.rect.centerx, p.rect.centery,
@@ -456,6 +505,7 @@ class Game:
                 [(255, 255, 255), (255, 120, 80), (255, 210, 90)],
                 count=26, speed=260, up=140, size=(3, 7),
             )
+            self.abilities.reset_active()
             self.perf.record_death(reason)
             if self.checkpoint:
                 p.respawn(self.checkpoint[0] - p.width // 2, self.checkpoint[1])
@@ -502,6 +552,7 @@ class Game:
         if self.player.buffs and self.player.respawn_lock <= 0:
             visuals.draw_buff_aura(self.screen, self.camera.apply(self.player.rect).center, self.player.buffs, t)
         self.player.draw(self.screen, self.camera)
+        self.abilities.draw(self.screen, self.camera, self.player)
         self.particles.draw(self.screen, self.camera)
         self.level.draw_water(self.screen, self.camera, t)
         self.level.draw_secrets(self.screen, self.camera)
@@ -546,6 +597,14 @@ class Game:
             self.draw_bar(22, y, 150, 14, left / self.BUFF_DURATION, self.BUFF_COLOURS.get(name, (255, 255, 255)),
                           f"{name.upper()} {left:.0f}s")
             y += 24
+
+        # ability cooldowns, bottom left
+        for index, (key, name) in enumerate(self.abilities.KEYS.items()):
+            left = self.abilities.cooldowns[name]
+            status = "Locked" if name not in self.abilities.unlocked else (f"{left:.1f}s" if left > 0 else "Ready")
+            colour = (120, 255, 140) if status == "Ready" else (220, 220, 230)
+            self.draw_text(self.small_font, f"{pygame.key.name(key).upper()} {name.title()}: {status}",
+                           colour, (22, self.height - 110 + index * 24))
 
         # objectives, top right
         labels = []
