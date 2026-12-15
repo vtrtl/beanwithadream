@@ -7,7 +7,7 @@ class MainMenu:
         self.width = width
         self.height = height
         cx = width // 2
-        self.play_button = Button("Play", (cx, 330))
+        self.play_button = Button("Level select", (cx, 330))
         self.quit_button = Button("Quit", (cx, 410))
         self.title_font = pygame.font.Font(None, 110)
         self.sub_font = pygame.font.Font(None, 34)

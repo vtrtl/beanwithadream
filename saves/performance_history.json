@@ -477,5 +477,31 @@
     },
     "completed": true,
     "when": "2026-10-23 21:00:19"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 25.2,
+    "par_time": 100,
+    "time_ratio": 0.252,
+    "deaths": 4,
+    "death_causes": {
+      "lava": 3,
+      "abyss": 1
+    },
+    "damage_taken": 60,
+    "defeats": {
+      "stomp": 3
+    },
+    "total_defeats": 3,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 29,
+    "coins_total": 32,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 2
+    },
+    "completed": true,
+    "when": "2026-12-15 12:46:13"
   }
 ]
