@@ -1,5 +1,6 @@
 import pygame
 from button import Button
+from screen_style import panel, text
 
 
 class MainMenu:
@@ -7,14 +8,15 @@ class MainMenu:
         self.width = width
         self.height = height
         cx = width // 2
-        self.play_button = Button("Select Level", (cx, 330))
-        self.shop_button = Button("Shop", (cx, 410))
-        self.quit_button = Button("Quit", (cx, 490))
-        self.title_font = pygame.font.Font(None, 110)
-        self.sub_font = pygame.font.Font(None, 34)
+        self.play_button = Button("Select Level", (cx, 285))
+        self.shop_button = Button("Shop", (cx, 355))
+        self.quit_button = Button("Quit", (cx, 425))
+        self.title_font = pygame.font.Font(None, 90)
+        self.sub_font = pygame.font.Font(None, 30)
+        self.progress = None
+        self.level_count = 10
 
     def handle(self, events):
-        """Returns "play", "shop", "quit" or None."""
         for event in events:
             if self.play_button.clicked(event):
                 return "play"
@@ -26,25 +28,19 @@ class MainMenu:
                 return "play"
         return None
 
-    def _text(self, screen, font, text, colour, center):
-        shadow = font.render(text, True, (25, 30, 70))
-        label = font.render(text, True, colour)
-        rect = label.get_rect(center=center)
-        screen.blit(shadow, rect.move(3, 3))
-        screen.blit(label, rect)
-
     def draw(self, screen, background=None, t=0.0):
         if background is not None:
-            background.draw(screen, t * 60, 0, t)  # the scenery slowly drifts by
+            background.draw(screen, t * 60, 0, t)
         else:
             screen.fill((30, 35, 70))
-
-        self._text(screen, self.title_font, "Bean With A Dream", (255, 255, 255), (self.width // 2, 170))
-        self._text(screen, self.sub_font, "A platformer that adapts to you", (255, 255, 255), (self.width // 2, 240))
-
-        self.play_button.draw(screen)
-        self.shop_button.draw(screen)
-        self.quit_button.draw(screen)
-
-        self._text(screen, self.sub_font, "Enter to select level  |  A / D move  |  Space jump",
-                   (255, 255, 255), (self.width // 2, self.height - 40))
+        cx = self.width // 2
+        panel(screen, (cx - 490, 25, 980, self.height - 50))
+        text(screen, self.title_font, "Bean With A Dream", (cx, 100))
+        text(screen, self.sub_font, "Explore, discover and upgrade", (cx, 160))
+        if self.progress is not None:
+            done = sum(self.progress.best(i) is not None for i in range(self.level_count))
+            text(screen, self.sub_font, f"Levels completed: {done}/{self.level_count}   |   Coins: {self.progress.coins}", (cx, 210), (255, 225, 110))
+        for button in (self.play_button, self.shop_button, self.quit_button):
+            button.draw(screen)
+        text(screen, self.sub_font, "A / D: Move   |   Space: Jump   |   Q: Fireball   |   E: Slam", (cx, 495))
+        text(screen, self.sub_font, "F: Shield   |   R: Time freeze", (cx, 530))

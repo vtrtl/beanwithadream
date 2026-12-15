@@ -1,22 +1,5 @@
 [
   {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 19.19,
-    "par_time": 130,
-    "time_ratio": 0.148,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "completed": true,
-    "when": "2026-10-22 21:21:40"
-  },
-  {
     "level": "Level 1 - First Steps",
     "time": 51.04,
     "par_time": 90,
@@ -686,5 +669,29 @@
     "secrets_total": 2,
     "completed": true,
     "when": "2026-12-15 19:22:41"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 31.71,
+    "par_time": 166,
+    "time_ratio": 0.191,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 3,
+      "fireball": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 157,
+    "coins_total": 169,
+    "lucky_blocks": 2,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-15 19:46:40"
   }
 ]

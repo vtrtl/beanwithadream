@@ -19,7 +19,7 @@ from themes import THEME_NAMES
 
 class Game:
     DEBUG = False
-    LEVELS = ["levels/level1.json", "levels/level2.json", "levels/level3.json"]
+    LEVELS = [f"levels/level{i}.json" for i in range(1, 11)]
     THEME_PREVIEW = True  # press T while playing to cycle through the themes
 
     # gameplay numbers (the adaptive difficulty system will tune these later)
@@ -47,14 +47,17 @@ class Game:
         self.anim_time = 0.0  # drives all the animations
 
         # translucent panel behind the top-left HUD
-        self.hud_panel = pygame.Surface((300, 100), pygame.SRCALPHA)
+        self.hud_panel = pygame.Surface((300, 138), pygame.SRCALPHA)
         pygame.draw.rect(self.hud_panel, (20, 20, 40, 120), self.hud_panel.get_rect(), border_radius=12)
 
         # states: "menu", "level_select", "shop", "playing", "level_complete"
         self.state = "menu"
         self.running = True
         self.menu = MainMenu(self.width, self.height)
+
         self.progress = SaveManager()
+        self.menu.progress = self.progress
+        self.menu.level_count = len(self.LEVELS)
         self.shop = Shop(self.width, self.height, self.progress)
         self.level_select = LevelSelect(self.width, self.height, self.LEVELS, self.progress)
         self.complete_screen = LevelCompleteScreen(self.width, self.height)
@@ -105,6 +108,7 @@ class Game:
         )
         self.perf.coins_total = self.level.coin_total
         self.perf.secrets_total = len(self.level.secrets)
+        self.broken_count = 0
         self.checkpoint = None
         self.hint_text = self.level.data.get("name", "")  # level title banner
         self.hint_timer = 3.0
@@ -123,7 +127,11 @@ class Game:
         if self.DEBUG:
             print("Level complete:", self.perf.to_dict())
         has_next = self.level_index + 1 < len(self.LEVELS)
-        self.complete_screen.set_results(self.perf.to_dict(), has_next)
+        results = self.perf.to_dict()
+        results["broken_count"] = self.broken_count
+        results["level_number"] = self.level_index + 1
+        results["level_count"] = len(self.LEVELS)
+        self.complete_screen.set_results(results, has_next)
         self.state = "level_complete"
 
     # ------------------------------------------------------------ main loop
@@ -202,7 +210,7 @@ class Game:
         if action == "menu":
             self.state = "menu"
             return
-        self.complete_screen.draw(self.screen)
+        self.complete_screen.draw(self.screen, self.menu_background, self.anim_time)
 
     # ------------------------------------------------------------ playing
     def run_playing(self, events, dt):
@@ -368,12 +376,30 @@ class Game:
                             [(255, 120, 60), (255, 230, 100)],
                             count=12, speed=150, up=100)
 
+    def break_terrain(self, block):
+        self.level.breakables.remove(block)
+        self.broken_count += 1
+        self.show_hint("Cracked terrain destroyed!")
+        self.particles.emit(block.rect.centerx, block.rect.centery,
+                            [(180, 150, 110), (230, 200, 150)],
+                            count=24, speed=200, up=130)
+
     def update_abilities(self, dt):
         a = self.abilities
         p = self.player
         for ball in list(a.fireballs):
             ball.update(dt)
-            if ball.life <= 0 or any(ball.rect.colliderect(r) for r in self.level.solids()):
+            if ball.life <= 0:
+                a.fireballs.remove(ball)
+                continue
+            hit = next((b for b in self.level.breakables
+                        if ball.rect.colliderect(b.rect)), None)
+            if hit is not None:
+                if hit.kind == "wall":
+                    self.break_terrain(hit)
+                a.fireballs.remove(ball)
+                continue
+            if any(ball.rect.colliderect(r) for r in self.level.solids()):
                 a.fireballs.remove(ball)
                 continue
             for enemy in list(self.level.enemies):
@@ -385,6 +411,10 @@ class Game:
             a.slamming = False
         if a.slamming and p.on_ground:
             a.slamming = False
+            feet = pygame.Rect(p.rect.left, p.rect.bottom - 2, p.rect.width, 5)
+            for block in list(self.level.breakables):
+                if block.kind == "floor" and feet.colliderect(block.rect):
+                    self.break_terrain(block)
             area = pygame.Rect(p.rect.centerx - 150, p.rect.bottom - 100, 300, 130)
             for enemy in list(self.level.enemies):
                 if area.colliderect(enemy.rect):
@@ -591,8 +621,11 @@ class Game:
             self.draw_text(self.small_font, f"Secrets: {self.perf.secrets_found}/{self.perf.secrets_total}",
                            (255, 225, 110), (22, 94))
 
+        self.draw_text(self.small_font, f"Terrain broken: {self.broken_count}",
+                       (255, 225, 110), (22, 118))
+
         # active buffs, under the panel
-        y = 116
+        y = 150
         for name, left in p.buffs.items():
             self.draw_bar(22, y, 150, 14, left / self.BUFF_DURATION, self.BUFF_COLOURS.get(name, (255, 255, 255)),
                           f"{name.upper()} {left:.0f}s")

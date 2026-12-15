@@ -2,6 +2,7 @@ import json
 import math
 import pygame
 from tile import Tile
+from breakable import Breakable
 from secret import SecretPassage
 from enemy import create_enemy
 from items import Coin, Pad, LuckyBlock, MovingPlatform, LootChest
@@ -51,6 +52,8 @@ class Level:
             else:
                 self.coins.append(Coin(*entry))
         self.coin_total = len(self.coins)
+        self.breakables = [Breakable(b["rect"], b["type"], self.theme)
+                           for b in self.data.get("breakables", [])]
 
         # pads: {"type": "spring" | "speed" | "jump", "x": centre, "y": ground height}
         self.pads = [Pad(p["type"], p["x"], p["y"]) for p in self.data.get("pads", [])]
@@ -92,6 +95,8 @@ class Level:
         self.theme_name = name if name in THEMES else DEFAULT_THEME
         self.theme = THEMES[self.theme_name]
         self._build_surfaces()
+        for block in self.breakables:
+            block.set_theme(self.theme)
         for secret in self.secrets:
             secret.set_theme(self.theme)
         for enemy in self.enemies:
@@ -102,6 +107,7 @@ class Level:
         """Every rect the player can stand on or bump into, this frame."""
         return (
             self.platforms
+            + [b.rect for b in self.breakables]
             + [m.rect for m in self.movers]
             + [b.rect for b in self.lucky_blocks]
         )
@@ -135,6 +141,9 @@ class Level:
     def draw_items(self, screen, camera, t=0.0):
         """Moving platforms, lucky blocks, pads and coins."""
         screen_rect = screen.get_rect().inflate(120, 120)
+        for block in self.breakables:
+            if camera.apply(block.rect).colliderect(screen_rect):
+                block.draw(screen, camera)
         for mover in self.movers:
             r = camera.apply(mover.rect)
             if r.colliderect(screen_rect):
