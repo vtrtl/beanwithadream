@@ -102,6 +102,7 @@ class Game:
             self.level.data.get("par_time"),
         )
         self.perf.coins_total = self.level.coin_total
+        self.perf.secrets_total = len(self.level.secrets)
         self.checkpoint = None
         self.hint_text = self.level.data.get("name", "")  # level title banner
         self.hint_timer = 3.0
@@ -283,6 +284,24 @@ class Game:
                             [chest.COLOURS[rarity], (255, 255, 255)],
                             count=25, speed=180, up=200)
 
+    def update_secrets(self, dt):
+        for secret in self.level.secrets:
+            if not secret.update(dt, self.player):
+                continue
+            self.perf.record_secret()
+            self.show_hint("Secret Discovered!", 3)
+            self.particles.emit(
+                secret.rect.centerx, secret.rect.centery,
+                [(255, 215, 80), (255, 255, 255)],
+                count=20, speed=160, up=120,
+            )
+            if self.perf.secrets_found == self.perf.secrets_total:
+                for _ in range(25):
+                    self.perf.record_coin()
+                    self.objectives.on_event("coin_collected")
+                self.perf.coins_total += 25
+                self.show_hint("All secrets discovered! +25 coins", 3)
+
     def handle_items(self):
         """Coins, pads and lucky blocks: everything the player touches or bumps into."""
         p = self.player
@@ -371,6 +390,8 @@ class Game:
                     [(255, 170, 60), (255, 220, 120)],
                     count=1, speed=40, up=20, gravity=100, life=(0.2, 0.4), size=(2, 4),
                 )
+
+        self.update_secrets(dt)
 
         # landing dust
         if p.on_ground and not was_on_ground and prev_vy > 300:
@@ -483,6 +504,7 @@ class Game:
         self.player.draw(self.screen, self.camera)
         self.particles.draw(self.screen, self.camera)
         self.level.draw_water(self.screen, self.camera, t)
+        self.level.draw_secrets(self.screen, self.camera)
         if self.ambient:
             self.ambient.draw(self.screen)
         self.draw_hud()
@@ -513,6 +535,10 @@ class Game:
         if p.breath < p.max_breath:
             colour = (90, 200, 255) if p.breath > 1.5 else (255, 120, 80)
             self.draw_bar(22, 78, 180, 14, p.breath / p.max_breath, colour, "AIR")
+
+        if self.perf.secrets_total:
+            self.draw_text(self.small_font, f"Secrets: {self.perf.secrets_found}/{self.perf.secrets_total}",
+                           (255, 225, 110), (22, 94))
 
         # active buffs, under the panel
         y = 116

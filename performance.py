@@ -28,6 +28,8 @@ class LevelPerformance:
         self.coins_total = 0            # coins that existed (set when the level starts)
         self.lucky_blocks = 0
         self.buffs_used = {}            # e.g. {"speed": 2, "jump": 1}
+        self.secrets_found = 0
+        self.secrets_total = 0
         self.completed = False
 
     def tick(self, dt):
@@ -46,6 +48,9 @@ class LevelPerformance:
 
     def record_coin(self):
         self.coins += 1
+
+    def record_secret(self):
+        self.secrets_found += 1
 
     def record_lucky_block(self):
         self.lucky_blocks += 1
@@ -86,6 +91,8 @@ class LevelPerformance:
             "coins_total": self.coins_total,
             "lucky_blocks": self.lucky_blocks,
             "buffs_used": dict(self.buffs_used),
+            "secrets_found": self.secrets_found,
+            "secrets_total": self.secrets_total,
             "completed": self.completed,
         }
 

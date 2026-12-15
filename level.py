@@ -2,6 +2,7 @@ import json
 import math
 import pygame
 from tile import Tile
+from secret import SecretPassage
 from enemy import create_enemy
 from items import Coin, Pad, LuckyBlock, MovingPlatform, LootChest
 from themes import THEMES, DEFAULT_THEME
@@ -60,6 +61,9 @@ class Level:
         # loot chests: [x_centre, y_feet]
         self.chests = [LootChest(*c) for c in self.data.get("chests", [])]
 
+        # secret passages: [x, y, w, h], not included in solid tiles
+        self.secrets = [SecretPassage(r, self.theme) for r in self.data.get("secrets", [])]
+
         # moving platforms: {"rect": [x, y, w, h], "from": [x, y], "to": [x, y], "speed": 80}
         self.movers = [
             MovingPlatform(m["rect"], m["from"], m["to"], m.get("speed", 80))
@@ -88,6 +92,8 @@ class Level:
         self.theme_name = name if name in THEMES else DEFAULT_THEME
         self.theme = THEMES[self.theme_name]
         self._build_surfaces()
+        for secret in self.secrets:
+            secret.set_theme(self.theme)
         for enemy in self.enemies:
             enemy.set_colour(self.theme[enemy.THEME_KEY])
 
@@ -165,6 +171,10 @@ class Level:
                 screen.blit(tile.surface, r.topleft)
             else:
                 pygame.draw.rect(screen, tile.colour, r)
+
+    def draw_secrets(self, screen, camera):
+        for secret in self.secrets:
+            secret.draw(screen, camera)
 
     def draw_water(self, screen, camera, t=0.0):
         """Translucent water, drawn on top of the player so they look submerged."""
