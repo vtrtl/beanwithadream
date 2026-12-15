@@ -3,6 +3,7 @@ import math
 import pygame
 from tile import Tile
 from breakable import Breakable
+from boss import Boss
 from secret import SecretPassage
 from enemy import create_enemy
 from items import Coin, Pad, LuckyBlock, MovingPlatform, LootChest
@@ -41,6 +42,8 @@ class Level:
 
         # enemies: {"type": "walker" | "flyer" | "hopper", "x": 900, "y": 550, "patrol": [850, 1350]}
         self.enemies = [create_enemy(e, self.theme) for e in self.data.get("enemies", [])]
+
+        self.boss = Boss(self.data["boss"]) if "boss" in self.data else None
 
         # coins: [x, y]  or a row  {"x": 300, "y": 450, "count": 4, "dx": 45}
         self.coins = []

@@ -384,6 +384,50 @@ class Game:
                             [(180, 150, 110), (230, 200, 150)],
                             count=24, speed=200, up=130)
 
+    def hit_boss(self, amount):
+        boss = self.level.boss
+        if boss is None or boss.health <= 0 or not boss.active:
+            return
+        if boss.take_damage(amount):
+            self.perf.record_defeat("boss")
+            for _ in range(boss.reward):
+                self.perf.record_coin()
+                self.objectives.on_event("coin_collected")
+            self.perf.coins_total += boss.reward
+            self.show_hint(f"Boss defeated! +{boss.reward} coins", 3)
+        self.particles.emit(boss.rect.centerx, boss.rect.centery,
+                            [boss.colour, (255, 255, 255)], count=15, speed=150, up=100)
+
+    def update_boss(self, dt):
+        boss = self.level.boss
+        p = self.player
+        if boss is None or boss.health <= 0:
+            return False
+        if not boss.left <= p.rect.centerx <= boss.right:
+            boss.shots.clear()
+            return False
+        if not boss.active:
+            boss.active = True
+            self.show_hint(boss.name, 3)
+        if self.abilities.freeze <= 0:
+            boss.update(dt, p.rect)
+        if p.respawn_lock > 0:
+            return False
+        damage = 0
+        if p.rect.colliderect(boss.rect):
+            if p.velocity_y > 0 and p.rect.bottom - boss.rect.top <= 30:
+                self.hit_boss(25)
+                p.bounce()
+            else:
+                damage = 20
+        for shot in list(boss.shots):
+            if p.rect.colliderect(shot.rect):
+                boss.shots.remove(shot)
+                damage = max(damage, 15)
+        if damage and self.abilities.shield <= 0 and p.take_damage(damage):
+            self.perf.record_damage(damage)
+        return p.health <= 0
+
     def update_abilities(self, dt):
         a = self.abilities
         p = self.player
@@ -402,6 +446,11 @@ class Game:
             if any(ball.rect.colliderect(r) for r in self.level.solids()):
                 a.fireballs.remove(ball)
                 continue
+            boss = self.level.boss
+            if boss and boss.active and boss.health > 0 and ball.rect.colliderect(boss.rect):
+                self.hit_boss(40)
+                a.fireballs.remove(ball)
+                continue
             for enemy in list(self.level.enemies):
                 if ball.rect.colliderect(enemy.rect):
                     self.ability_hit(enemy, 1, "fireball")
@@ -416,6 +465,9 @@ class Game:
                 if block.kind == "floor" and feet.colliderect(block.rect):
                     self.break_terrain(block)
             area = pygame.Rect(p.rect.centerx - 150, p.rect.bottom - 100, 300, 130)
+            boss = self.level.boss
+            if boss and area.colliderect(boss.rect):
+                self.hit_boss(65)
             for enemy in list(self.level.enemies):
                 if area.colliderect(enemy.rect):
                     self.ability_hit(enemy, 2, "slam")
@@ -527,7 +579,13 @@ class Game:
                     dead = True
                     reason = "enemy"
 
+        if not dead and self.update_boss(dt):
+            dead = True
+            reason = "boss"
+
         if dead:
+            if self.level.boss:
+                self.level.boss.shots.clear()
             if self.DEBUG:
                 print(f"DIED: {reason} at x={p.rect.x} y={p.rect.y}")
             self.particles.emit(
@@ -558,10 +616,10 @@ class Game:
 
         # exit door: only opens once the required objectives are done
         if not dead and self.level.exit_rect and p.rect.colliderect(self.level.exit_rect):
-            if self.objectives.required_done:
+            if self.objectives.required_done and (not self.level.boss or self.level.boss.health <= 0):
                 self.finish_level()
                 return
-            self.hint_text = "The exit is locked - finish the objectives first"
+            self.hint_text = "Defeat the boss first" if self.level.boss and self.level.boss.health > 0 else "The exit is locked - finish the objectives first"
             self.hint_timer = 2.0
 
         self.camera.update(
@@ -574,11 +632,13 @@ class Game:
         t = self.anim_time
         self.background.draw(self.screen, self.camera.offset_x, self.camera.offset_y, t)
         self.level.draw(self.screen, self.camera, t)
-        self.level.draw_exit(self.screen, self.camera, self.objectives.required_done, t)
+        self.level.draw_exit(self.screen, self.camera, self.objectives.required_done and (not self.level.boss or self.level.boss.health <= 0), t)
         self.level.draw_checkpoints(self.screen, self.camera, self.checkpoint, t)
         self.level.draw_items(self.screen, self.camera, t)
         for enemy in self.level.enemies:
             enemy.draw(self.screen, self.camera)
+        if self.level.boss:
+            self.level.boss.draw(self.screen, self.camera)
         if self.player.buffs and self.player.respawn_lock <= 0:
             visuals.draw_buff_aura(self.screen, self.camera.apply(self.player.rect).center, self.player.buffs, t)
         self.player.draw(self.screen, self.camera)
@@ -589,6 +649,13 @@ class Game:
         if self.ambient:
             self.ambient.draw(self.screen)
         self.draw_hud()
+        boss = self.level.boss
+        if boss and boss.active and boss.health > 0:
+            label = f"{boss.name} | Phase {boss.phase} | {boss.health}/{boss.max_health}"
+            width = self.small_font.size(label)[0]
+            self.draw_text(self.small_font, label, (255, 220, 150), (self.width // 2 - width // 2, self.height - 72))
+            self.draw_bar(self.width // 2 - 150, self.height - 45, 300, 16,
+                          boss.health / boss.max_health, (220, 65, 80), "")
 
     # ------------------------------------------------------------ HUD
     def draw_text(self, font, text, colour, pos):
