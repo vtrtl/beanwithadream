@@ -57,6 +57,9 @@ class Level:
         # lucky blocks: [x, y] (top-left corner), hit them from below
         self.lucky_blocks = [LuckyBlock(*b) for b in self.data.get("lucky_blocks", [])]
 
+        # loot chests: [x_centre, y_feet]
+        self.chests = [LootChest(*c) for c in self.data.get("chests", [])]
+
         # moving platforms: {"rect": [x, y, w, h], "from": [x, y], "to": [x, y], "speed": 80}
         self.movers = [
             MovingPlatform(m["rect"], m["from"], m["to"], m.get("speed", 80))
@@ -142,6 +145,10 @@ class Level:
             sx, sy = coin.x - camera.offset_x, coin.y - camera.offset_y
             if -40 < sx < screen.get_width() + 40:
                 visuals.draw_coin(screen, sx, sy, t, coin.phase)
+
+        for chest in self.chests:
+            if camera.apply(chest.rect).colliderect(screen_rect):
+                chest.draw(screen, camera)
 
     def draw(self, screen, camera, t=0.0):
         """Draw everything except water (water is drawn after the player)."""

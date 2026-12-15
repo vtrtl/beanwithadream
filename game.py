@@ -257,10 +257,40 @@ class Game:
         self.particles.emit(block.rect.centerx, block.rect.top, colours,
                             count=16, speed=170, up=180, size=(3, 6))
 
+    def chest_reward(self, chest):
+        rarity = chest.open()
+        if rarity is None:
+            return
+
+        p = self.player
+        rewards = {"common": 10, "rare": 25, "epic": 40, "legendary": 100}
+        coins = rewards[rarity]
+
+        for _ in range(coins):
+            self.perf.record_coin()
+            self.objectives.on_event("coin_collected")
+        self.perf.coins_total += coins
+
+        if rarity == "epic":
+            p.health = p.max_health
+        elif rarity == "legendary":
+            for kind in ("speed", "jump"):
+                p.add_buff(kind, 15)
+                self.perf.record_buff(kind)
+
+        self.show_hint(f"{rarity.title()} chest! +{coins} coins", 3)
+        self.particles.emit(chest.rect.centerx, chest.rect.top,
+                            [chest.COLOURS[rarity], (255, 255, 255)],
+                            count=25, speed=180, up=200)
+
     def handle_items(self):
         """Coins, pads and lucky blocks: everything the player touches or bumps into."""
         p = self.player
         level = self.level
+
+        for chest in level.chests:
+            if not chest.opened and p.rect.colliderect(chest.rect):
+                self.chest_reward(chest)
 
         remaining = []
         for coin in level.coins:

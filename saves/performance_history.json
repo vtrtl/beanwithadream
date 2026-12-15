@@ -503,5 +503,57 @@
     },
     "completed": true,
     "when": "2026-12-15 12:46:13"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 20.08,
+    "par_time": 100,
+    "time_ratio": 0.201,
+    "deaths": 1,
+    "death_causes": {
+      "lava": 1
+    },
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 4
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 76,
+    "coins_total": 77,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "speed": 2
+    },
+    "completed": true,
+    "when": "2026-12-15 13:07:31"
+  },
+  {
+    "level": "Level 1 - First Steps",
+    "time": 67.93,
+    "par_time": 100,
+    "time_ratio": 0.679,
+    "deaths": 6,
+    "death_causes": {
+      "lava": 5,
+      "abyss": 1
+    },
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 4
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 59,
+    "coins_total": 59,
+    "lucky_blocks": 2,
+    "buffs_used": {
+      "jump": 1,
+      "speed": 2
+    },
+    "completed": true,
+    "when": "2026-12-15 13:09:21"
   }
 ]
