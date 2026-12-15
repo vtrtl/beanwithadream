@@ -1,2 +1,3 @@
 .vscode/
 __pycache__/
+saves/performance_history.json
