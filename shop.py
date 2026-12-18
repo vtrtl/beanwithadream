@@ -56,8 +56,3 @@ class Shop:
         text(screen, self.small_font, self.message, (cx, 475), (255, 225, 110))
         self.back_button.draw(screen)
 
-    def shop_reset(self):
-        for event in events:
-            if self.reset_button.clicked(event):
-                self.progress.reset_upgrades()
-                self.message = "Shop reset!"
