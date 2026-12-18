@@ -1,3 +1,5 @@
+from asyncio import events
+
 import pygame
 from button import Button
 from save_manager import UPGRADES
@@ -18,6 +20,7 @@ class Shop:
         self.buttons = {name: Button("Buy", (width // 2 + 300, 190 + i * 100), size=(240, 56))
                         for i, name in enumerate(self.names)}
         self.back_button = Button("Back", (width // 2, height - 55))
+        self.reset_button = Button("Reset Shop", (width // 2, height - 115), size=(240, 56))
 
     def handle(self, events):
         for event in events:
@@ -32,7 +35,7 @@ class Shop:
         background.draw(screen, t * 60, 0, t)
         cx = self.width // 2
         panel(screen, (cx - 550, 20, 1100, self.height - 40))
-        text(screen, self.title_font, "Upgrade Shop", (cx, 65))
+        text(screen, self.title_font, "Polski Sklep", (cx, 65))
         text(screen, self.font, f"Coins: {self.progress.coins}", (cx, 115), (255, 225, 110))
         for i, name in enumerate(self.names):
             y = 190 + i * 100
@@ -52,3 +55,9 @@ class Shop:
                 button.draw(screen)
         text(screen, self.small_font, self.message, (cx, 475), (255, 225, 110))
         self.back_button.draw(screen)
+
+    def shop_reset(self):
+        for event in events:
+            if self.reset_button.clicked(event):
+                self.progress.reset_upgrades()
+                self.message = "Shop reset!"

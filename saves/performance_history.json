@@ -1,697 +1,713 @@
 [
   {
-    "level": "Level 1 - First Steps",
-    "time": 51.04,
-    "par_time": 90,
-    "time_ratio": 0.567,
-    "deaths": 2,
-    "death_causes": {
-      "lava": 1,
-      "drowned": 1
-    },
+    "level": "Level 7 - Midnight Fortress",
+    "time": 10.63,
+    "par_time": 238,
+    "time_ratio": 0.045,
+    "deaths": 0,
+    "death_causes": {},
     "damage_taken": 0,
     "defeats": {
-      "stomp": 3
+      "stomp": 2
     },
-    "total_defeats": 3,
+    "total_defeats": 2,
     "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:04:57"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 29.29,
-    "par_time": 90,
-    "time_ratio": 0.325,
-    "deaths": 2,
-    "death_causes": {
-      "lava": 1,
-      "abyss": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:06:09"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 18.49,
-    "par_time": 110,
-    "time_ratio": 0.168,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:06:29"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 19.3,
-    "par_time": 130,
-    "time_ratio": 0.148,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 2,
     "objectives_total": 2,
-    "completed": true,
-    "when": "2026-10-23 10:06:49"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 46.4,
-    "par_time": 90,
-    "time_ratio": 0.516,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:08:22"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 32.55,
-    "par_time": 110,
-    "time_ratio": 0.296,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:08:57"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 21.02,
-    "par_time": 90,
-    "time_ratio": 0.234,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:12:26"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 19.89,
-    "par_time": 110,
-    "time_ratio": 0.181,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 1,
-    "objectives_total": 1,
-    "completed": true,
-    "when": "2026-10-23 10:12:50"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 18.19,
-    "par_time": 130,
-    "time_ratio": 0.14,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "completed": true,
-    "when": "2026-10-23 10:13:08"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 24.17,
-    "par_time": 100,
-    "time_ratio": 0.242,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 35,
-    "coins_total": 35,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 10:41:16"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 57.27,
-    "par_time": 115,
-    "time_ratio": 0.498,
-    "deaths": 1,
-    "death_causes": {
-      "enemy": 1
-    },
-    "damage_taken": 160,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 28,
-    "coins_total": 28,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 2
-    },
-    "completed": true,
-    "when": "2026-10-23 10:42:15"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 28.27,
-    "par_time": 135,
-    "time_ratio": 0.209,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 85,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 3,
-    "objectives_total": 3,
-    "coins": 19,
-    "coins_total": 19,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 10:42:44"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 32.87,
-    "par_time": 135,
-    "time_ratio": 0.244,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 45,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 3,
-    "objectives_total": 3,
-    "coins": 25,
-    "coins_total": 25,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 10:43:26"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 37.46,
-    "par_time": 100,
-    "time_ratio": 0.375,
-    "deaths": 3,
-    "death_causes": {
-      "lava": 3
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 32,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-10-23 10:44:10"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 41.69,
-    "par_time": 115,
-    "time_ratio": 0.363,
-    "deaths": 2,
-    "death_causes": {
-      "lava": 2
-    },
-    "damage_taken": 40,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 24,
-    "coins_total": 25,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 10:44:54"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 100.28,
-    "par_time": 100,
-    "time_ratio": 1.003,
-    "deaths": 7,
-    "death_causes": {
-      "lava": 7
-    },
-    "damage_taken": 100,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 35,
-    "coins_total": 35,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 18:25:18"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 64.67,
-    "par_time": 115,
-    "time_ratio": 0.562,
-    "deaths": 2,
-    "death_causes": {
-      "lava": 2
-    },
-    "damage_taken": 85,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 31,
-    "coins_total": 31,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 18:26:24"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 50.6,
-    "par_time": 135,
-    "time_ratio": 0.375,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 6
-    },
-    "total_defeats": 6,
-    "objectives_done": 2,
-    "objectives_total": 3,
-    "coins": 12,
-    "coins_total": 19,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 4,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 18:27:15"
-  },
-  {
-    "level": "Level 3 - Frostbite Gauntlet",
-    "time": 22.82,
-    "par_time": 135,
-    "time_ratio": 0.169,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 7
-    },
-    "total_defeats": 7,
-    "objectives_done": 3,
-    "objectives_total": 3,
-    "coins": 16,
-    "coins_total": 22,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-10-23 21:00:19"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 25.2,
-    "par_time": 100,
-    "time_ratio": 0.252,
-    "deaths": 4,
-    "death_causes": {
-      "lava": 3,
-      "abyss": 1
-    },
-    "damage_taken": 60,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 29,
-    "coins_total": 32,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-12-15 12:46:13"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 20.08,
-    "par_time": 100,
-    "time_ratio": 0.201,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 76,
-    "coins_total": 77,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-12-15 13:07:31"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 67.93,
-    "par_time": 100,
-    "time_ratio": 0.679,
-    "deaths": 6,
-    "death_causes": {
-      "lava": 5,
-      "abyss": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 59,
-    "coins_total": 59,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "jump": 1,
-      "speed": 2
-    },
-    "completed": true,
-    "when": "2026-12-15 13:09:21"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 38.64,
-    "par_time": 100,
-    "time_ratio": 0.386,
-    "deaths": 2,
-    "death_causes": {
-      "abyss": 1,
-      "lava": 1
-    },
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 107,
-    "coins_total": 107,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "jump": 1,
-      "speed": 1
-    },
-    "completed": true,
-    "when": "2026-12-15 13:15:50"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 33.79,
-    "par_time": 115,
-    "time_ratio": 0.294,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 45,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 31,
-    "coins_total": 31,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "completed": true,
-    "when": "2026-12-15 13:16:26"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 22.03,
-    "par_time": 100,
-    "time_ratio": 0.22,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 101,
-    "coins_total": 102,
-    "lucky_blocks": 1,
-    "buffs_used": {
-      "speed": 1
-    },
-    "secrets_found": 2,
-    "secrets_total": 2,
-    "completed": true,
-    "when": "2026-12-15 19:09:54"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 25.89,
-    "par_time": 100,
-    "time_ratio": 0.259,
-    "deaths": 1,
-    "death_causes": {
-      "lava": 1
-    },
-    "damage_taken": 0,
-    "defeats": {
-      "fireball": 1,
-      "stomp": 2,
-      "slam": 1
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 90,
-    "coins_total": 90,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1
-    },
-    "secrets_found": 2,
-    "secrets_total": 2,
-    "completed": true,
-    "when": "2026-12-15 19:15:38"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 19.91,
-    "par_time": 166,
-    "time_ratio": 0.12,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 25,
-    "defeats": {
-      "stomp": 3,
-      "fireball": 1
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 226,
-    "coins_total": 229,
-    "lucky_blocks": 2,
-    "buffs_used": {
-      "speed": 1,
-      "jump": 1
-    },
-    "secrets_found": 2,
-    "secrets_total": 2,
-    "completed": true,
-    "when": "2026-12-15 19:21:42"
-  },
-  {
-    "level": "Level 2 - Moonlit Ledges",
-    "time": 28.67,
-    "par_time": 190,
-    "time_ratio": 0.151,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 20,
-    "defeats": {
-      "stomp": 4
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 239,
-    "coins_total": 241,
-    "lucky_blocks": 3,
-    "buffs_used": {
-      "jump": 2,
-      "speed": 2
-    },
-    "secrets_found": 2,
-    "secrets_total": 2,
-    "completed": true,
-    "when": "2026-12-15 19:22:12"
-  },
-  {
-    "level": "Level 3 - Sunken Ruins",
-    "time": 28.46,
-    "par_time": 190,
-    "time_ratio": 0.15,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 3
-    },
-    "total_defeats": 3,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 150,
-    "coins_total": 153,
-    "lucky_blocks": 3,
-    "buffs_used": {
-      "jump": 1,
-      "speed": 1
-    },
-    "secrets_found": 2,
-    "secrets_total": 2,
-    "completed": true,
-    "when": "2026-12-15 19:22:41"
-  },
-  {
-    "level": "Level 1 - First Steps",
-    "time": 31.71,
-    "par_time": 166,
-    "time_ratio": 0.191,
-    "deaths": 0,
-    "death_causes": {},
-    "damage_taken": 0,
-    "defeats": {
-      "stomp": 3,
-      "fireball": 1
-    },
-    "total_defeats": 4,
-    "objectives_done": 2,
-    "objectives_total": 2,
-    "coins": 157,
-    "coins_total": 169,
-    "lucky_blocks": 2,
+    "coins": 77,
+    "coins_total": 100,
+    "lucky_blocks": 0,
     "buffs_used": {},
     "secrets_found": 2,
     "secrets_total": 2,
     "completed": true,
-    "when": "2026-12-15 19:46:40"
+    "when": "2026-12-16 09:14:48"
+  },
+  {
+    "level": "Level 8 - Frostbite Caverns",
+    "time": 9.49,
+    "par_time": 238,
+    "time_ratio": 0.04,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 20,
+    "defeats": {},
+    "total_defeats": 0,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 70,
+    "coins_total": 97,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:14:59"
+  },
+  {
+    "level": "Level 9 - Trial of Fire",
+    "time": 25.64,
+    "par_time": 262,
+    "time_ratio": 0.098,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 35,
+    "defeats": {
+      "stomp": 2,
+      "boss": 1
+    },
+    "total_defeats": 3,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 239,
+    "coins_total": 259,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:15:25"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 63.53,
+    "par_time": 286,
+    "time_ratio": 0.222,
+    "deaths": 1,
+    "death_causes": {
+      "boss": 1
+    },
+    "damage_taken": 245,
+    "defeats": {
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 283,
+    "coins_total": 302,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:16:30"
+  },
+  {
+    "level": "Level 1 - Forgotten Forest",
+    "time": 96.32,
+    "par_time": 300,
+    "time_ratio": 0.321,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 45,
+    "defeats": {
+      "fireball": 5,
+      "slam": 1,
+      "stomp": 3
+    },
+    "total_defeats": 9,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 221,
+    "coins_total": 234,
+    "lucky_blocks": 0,
+    "buffs_used": {
+      "speed": 1,
+      "jump": 1
+    },
+    "secrets_found": 3,
+    "secrets_total": 3,
+    "completed": true,
+    "when": "2026-12-16 09:31:18"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 62.46,
+    "par_time": 286,
+    "time_ratio": 0.218,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 155,
+    "defeats": {
+      "stomp": 2,
+      "fireball": 1,
+      "boss": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 311,
+    "coins_total": 312,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:32:33"
+  },
+  {
+    "level": "Level 3 - Sunken Ruins",
+    "time": 17.37,
+    "par_time": 190,
+    "time_ratio": 0.091,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 40,
+    "defeats": {
+      "boss": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 175,
+    "coins_total": 194,
+    "lucky_blocks": 0,
+    "buffs_used": {
+      "speed": 1,
+      "jump": 1
+    },
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:33:09"
+  },
+  {
+    "level": "Level 6 - Forgotten Temple",
+    "time": 17.87,
+    "par_time": 238,
+    "time_ratio": 0.075,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 30,
+    "defeats": {
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 121,
+    "coins_total": 142,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:33:30"
+  },
+  {
+    "level": "Level 9 - Trial of Fire",
+    "time": 28.16,
+    "par_time": 262,
+    "time_ratio": 0.107,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 110,
+    "defeats": {
+      "boss": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 193,
+    "coins_total": 204,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 09:34:04"
+  },
+  {
+    "level": "Level 1 - Forgotten Forest",
+    "time": 90.22,
+    "par_time": 300,
+    "time_ratio": 0.301,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 20,
+    "defeats": {
+      "fireball": 6,
+      "stomp": 3,
+      "slam": 1
+    },
+    "total_defeats": 10,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 174,
+    "coins_total": 174,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 3,
+    "secrets_total": 3,
+    "completed": true,
+    "when": "2026-12-16 10:39:15"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 59.16,
+    "par_time": 286,
+    "time_ratio": 0.207,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 145,
+    "defeats": {
+      "fireball": 2,
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 311,
+    "coins_total": 312,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:40:22"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 53.27,
+    "par_time": 286,
+    "time_ratio": 0.186,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 130,
+    "defeats": {
+      "stomp": 3,
+      "boss": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 311,
+    "coins_total": 312,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:42:32"
+  },
+  {
+    "level": "Level 1 - Forgotten Forest",
+    "time": 15.52,
+    "par_time": 300,
+    "time_ratio": 0.052,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 20,
+    "defeats": {
+      "stomp": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 51,
+    "coins_total": 109,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 1,
+    "secrets_total": 3,
+    "completed": true,
+    "when": "2026-12-16 10:42:58"
+  },
+  {
+    "level": "Level 3 - Sunken Ruins",
+    "time": 18.95,
+    "par_time": 190,
+    "time_ratio": 0.1,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 80,
+    "defeats": {
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 116,
+    "coins_total": 129,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:43:25"
+  },
+  {
+    "level": "Level 3 - Sunken Ruins",
+    "time": 14.04,
+    "par_time": 190,
+    "time_ratio": 0.074,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 138,
+    "coins_total": 154,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:43:42"
+  },
+  {
+    "level": "Level 5 - Frozen Heights",
+    "time": 13.5,
+    "par_time": 214,
+    "time_ratio": 0.063,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {},
+    "total_defeats": 0,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 40,
+    "coins_total": 66,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:44:01"
+  },
+  {
+    "level": "Level 2 - Moonlit Ledges",
+    "time": 4.6,
+    "par_time": 190,
+    "time_ratio": 0.024,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 117,
+    "coins_total": 131,
+    "lucky_blocks": 0,
+    "buffs_used": {
+      "speed": 1,
+      "jump": 1
+    },
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:44:13"
+  },
+  {
+    "level": "Level 4 - Scorching Sands",
+    "time": 7.98,
+    "par_time": 214,
+    "time_ratio": 0.037,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 2
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 60,
+    "coins_total": 75,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:44:34"
+  },
+  {
+    "level": "Level 6 - Forgotten Temple",
+    "time": 16.7,
+    "par_time": 238,
+    "time_ratio": 0.07,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 35,
+    "defeats": {
+      "boss": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 204,
+    "coins_total": 222,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:44:56"
+  },
+  {
+    "level": "Level 7 - Midnight Fortress",
+    "time": 9.63,
+    "par_time": 238,
+    "time_ratio": 0.04,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {
+      "stomp": 2
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 40,
+    "coins_total": 60,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:45:11"
+  },
+  {
+    "level": "Level 8 - Frostbite Caverns",
+    "time": 9.78,
+    "par_time": 238,
+    "time_ratio": 0.041,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {},
+    "total_defeats": 0,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 89,
+    "coins_total": 107,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:45:29"
+  },
+  {
+    "level": "Level 8 - Frostbite Caverns",
+    "time": 9.39,
+    "par_time": 238,
+    "time_ratio": 0.039,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 0,
+    "defeats": {},
+    "total_defeats": 0,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 82,
+    "coins_total": 97,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:45:41"
+  },
+  {
+    "level": "Level 9 - Trial of Fire",
+    "time": 20.36,
+    "par_time": 262,
+    "time_ratio": 0.078,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 30,
+    "defeats": {
+      "boss": 1
+    },
+    "total_defeats": 1,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 204,
+    "coins_total": 214,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:46:06"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 32.96,
+    "par_time": 286,
+    "time_ratio": 0.115,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 150,
+    "defeats": {
+      "stomp": 1,
+      "boss": 1
+    },
+    "total_defeats": 2,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 276,
+    "coins_total": 292,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 1,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 10:46:47"
+  },
+  {
+    "level": "Level 1 - Forgotten Forest",
+    "time": 45.18,
+    "par_time": 300,
+    "time_ratio": 0.151,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 45,
+    "defeats": {
+      "stomp": 4,
+      "fireball": 1
+    },
+    "total_defeats": 5,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 140,
+    "coins_total": 174,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 3,
+    "secrets_total": 3,
+    "completed": true,
+    "when": "2026-12-16 11:55:49"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 31.19,
+    "par_time": 286,
+    "time_ratio": 0.109,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 55,
+    "defeats": {
+      "stomp": 3,
+      "boss": 1
+    },
+    "total_defeats": 4,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 291,
+    "coins_total": 312,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 12:06:41"
+  },
+  {
+    "level": "Level 2 - Moonlit Ledges",
+    "time": 6.8,
+    "par_time": 190,
+    "time_ratio": 0.036,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 2
+    },
+    "total_defeats": 2,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 110,
+    "coins_total": 121,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 12:06:54"
+  },
+  {
+    "level": "Level 2 - Moonlit Ledges",
+    "time": 6.98,
+    "par_time": 190,
+    "time_ratio": 0.037,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 2
+    },
+    "total_defeats": 2,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 65,
+    "coins_total": 76,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 12:07:05"
+  },
+  {
+    "level": "Level 2 - Moonlit Ledges",
+    "time": 6.74,
+    "par_time": 190,
+    "time_ratio": 0.035,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 25,
+    "defeats": {
+      "stomp": 2
+    },
+    "total_defeats": 2,
+    "objectives_done": 2,
+    "objectives_total": 2,
+    "coins": 68,
+    "coins_total": 81,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-16 12:07:13"
+  },
+  {
+    "level": "Level 10 - The Final Dream",
+    "time": 38.58,
+    "par_time": 286,
+    "time_ratio": 0.135,
+    "deaths": 0,
+    "death_causes": {},
+    "damage_taken": 65,
+    "defeats": {
+      "stomp": 2,
+      "boss": 1
+    },
+    "total_defeats": 3,
+    "objectives_done": 1,
+    "objectives_total": 2,
+    "coins": 275,
+    "coins_total": 302,
+    "lucky_blocks": 0,
+    "buffs_used": {},
+    "secrets_found": 2,
+    "secrets_total": 2,
+    "completed": true,
+    "when": "2026-12-18 10:15:56"
   }
 ]

@@ -147,9 +147,9 @@ class Player:
 
         keys = pygame.key.get_pressed()
         movement_x = 0
-        if keys[pygame.K_a]:
+        if keys[pygame.K_a] or keys[pygame.K_LEFT]:
             movement_x -= 1
-        if keys[pygame.K_d]:
+        if keys[pygame.K_d] or keys[pygame.K_RIGHT]:
             movement_x += 1
         self.moving_x = movement_x
         if movement_x != 0:
@@ -184,7 +184,7 @@ class Player:
             self.pos_x = float(self.rect.x)
 
         # ---- jump / swim (uses on_ground from the previous frame) ----
-        if keys[pygame.K_SPACE]:
+        if keys[pygame.K_SPACE] or keys[pygame.K_w] or keys[pygame.K_UP]:
             if self.on_ground:
                 jump = self.jump_strength * (self.jump_buff_mult if "jump" in self.buffs else 1.0)
                 self.velocity_y = -jump
